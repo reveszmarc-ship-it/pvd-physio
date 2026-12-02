@@ -1,0 +1,43 @@
+# Physio Vision Different
+
+> Cabinet de physiothérapie à Genève, spécialisé dans le traitement du dos. Physiothérapeute : Szalai Zsuzsanna.
+
+- Adresse : Avenue de France 6, 1202 Genève, Suisse
+- Téléphone : +41 76 478 01 90
+- E-mail : pvd.physio@gmail.com
+- Horaires : lundi–vendredi 08:00–19:00
+- Langues : français, hongrois, anglais
+
+## Pages
+
+- [Accueil](https://pvd-physio.ch/) : présentation, spécialités, méthodes, prise de rendez-vous
+- [Articles](https://pvd-physio.ch/articles/) : conseils de physiothérapie
+
+## Articles
+
+- [Retrouver des Articulations Jeunes selon la Science - Conseils du Cabinet de Physiothérapie de Genève](https://pvd-physio.ch/articles/articulations-jeunes/)
+- [Blessures de l'épaule et déchirure de la coiffe des rotateurs](https://pvd-physio.ch/articles/blessure-epaule-coiffe-rotateurs/)
+- [Les Causes du Blocage Cervical : Ce que Vous Devez Savoir](https://pvd-physio.ch/articles/causes-blocage-cervical/)
+- [Conducteurs frontaliers : 5 exercices pour réduire les douleurs et les raideurs musculaires en voiture](https://pvd-physio.ch/articles/conducteurs-frontaliers/)
+- [Connaissez-vous le fascia ?](https://pvd-physio.ch/articles/connaitre-le-fascia/)
+- [Courez pour votre santé et découvrez Genève en même temps !](https://pvd-physio.ch/articles/course-geneve/)
+- [Comment traiter efficacement la douleur de genou ? Conseils d'un physiothérapeute à Genève](https://pvd-physio.ch/articles/douleur-genou/)
+- [Entorse de Cheville : Comment Retrouver Votre Mobilité](https://pvd-physio.ch/articles/entorse-cheville/)
+- [Les étirements SONT-ILS INUTILES ? La vérité derrière la science de la physiothérapie](https://pvd-physio.ch/articles/etirements-partie-1/)
+- [Les étirements SONT-ILS INUTILES ? La vérité derrière la science de la physiothérapie - Partie 2](https://pvd-physio.ch/articles/etirements-partie-2/)
+- [5 exercices en voiture : les instructions détaillées](https://pvd-physio.ch/articles/exercices-en-voiture/)
+- [Fasciathérapie : une approche innovante pour soulager la douleur](https://pvd-physio.ch/articles/fasciatherapie/)
+- [Gérer une Fracture de la Main : Les Conseils du Cabinet de Physiothérapie de Genève](https://pvd-physio.ch/articles/fracture-main/)
+- [L'halothérapie : la thérapie par le sel](https://pvd-physio.ch/articles/halotherapie/)
+- [Halothérapie et physiothérapie à Genève : comment combiner ces deux approches pour votre bien-être respiratoire ?](https://pvd-physio.ch/articles/halotherapie-physiotherapie/)
+- [L'importance de l'hydratation pour les patients en physiothérapie: les conseils de notre cabinet à Genève](https://pvd-physio.ch/articles/importance-hydratation/)
+- [La lombalgie : causes et symptômes](https://pvd-physio.ch/articles/lombalgie-causes-symptomes/)
+- [Lombosciatalgie et Physiothérapie : Trouvez un Soulagement Efficace au Cabinet de Physiothérapie de Genève](https://pvd-physio.ch/articles/lombosciatalgie/)
+- [LUMBAGO : Comment soulager un mal de dos aigu ?](https://pvd-physio.ch/articles/lumbago/)
+- [Le mal de dos : comment un physiothérapeute peut vous aider](https://pvd-physio.ch/articles/mal-de-dos/)
+- [La marche au parc Bon Repos : un allié pour votre santé](https://pvd-physio.ch/articles/marche-parc-bon-repos/)
+- [Comment la physiothérapie aide les patients atteints de la maladie de Parkinson à retrouver leur qualité de vie](https://pvd-physio.ch/articles/physiotherapie-parkinson/)
+- [Physiothérapie et travail de bureau : comment éviter les blessures courantes ?](https://pvd-physio.ch/articles/physiotherapie-travail-de-bureau/)
+- [Physiothérapeute en urgence à Genève](https://pvd-physio.ch/articles/physiotherapie-urgence/)
+- [Prévenir les blessures du genou](https://pvd-physio.ch/articles/prevenir-blessures-genou/)
+- [Les techniques de traitement du fascia en physiothérapie](https://pvd-physio.ch/articles/techniques-traitement-fascia/)
